@@ -4,6 +4,13 @@
 
 I'm a Computer Science student and a junior developer at Shakers, a Brazilian e-commerce agency. I work on Shopify stores day to day, mostly on themes, and I've also started building app extensions and working with Hydrogen.
 
+## Let's connect
+
+<p>
+  <a href="https://www.linkedin.com/in/natasha-yonamine/"><img src="https://img.shields.io/badge/LinkedIn-Natasha_Yonamine-0A66C2?style=for-the-badge" alt="LinkedIn: Natasha Yonamine" height="36"></a>
+  <a href="mailto:natashayonamine@gmail.com"><img src="https://img.shields.io/badge/Email-natashayonamine%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: natashayonamine@gmail.com" height="36"></a>
+</p>
+
 ## Experience so far
 
 - **Shopify themes:** building and adjusting sections, product pages, collections and carts with Liquid, CSS and JavaScript
@@ -35,7 +42,3 @@ I'm a Computer Science student and a junior developer at Shakers, a Brazilian e-
 <p align="center">
   <img src="assets/snake.svg" alt="Snake moving through my GitHub contributions" width="100%">
 </p>
-
-## Let's connect
-
-[LinkedIn](https://www.linkedin.com/in/natasha-yonamine/) · [Email](mailto:natashayonamine@gmail.com)
