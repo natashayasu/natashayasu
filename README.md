@@ -1,28 +1,30 @@
 # Hi, I'm Natasha Kaori 👋
 
-**Front-end Developer | Shopify & Hydrogen**
+**Junior Front-end Developer | Shopify**
 
-I build and maintain Shopify stores at Shakers, a Brazilian e-commerce agency. I've contributed to 30+ store projects, from Liquid themes to headless storefronts with Hydrogen and React.
+I'm a Computer Science student and a junior developer at Shakers, a Brazilian e-commerce agency. I work on Shopify stores day to day, mostly on themes, and I've also started building app extensions and working with Hydrogen.
 
-I'm also a Computer Science student.
+## Experience so far
 
-## What I work on
-
-- **Shopify themes:** custom sections, product pages, collections, filters, cart and variant logic
-- **Headless storefronts:** Hydrogen, React and TypeScript, with Weaverse for visual editing
-- **Checkout and customer accounts:** UI extensions, Checkout Blocks and Shopify Flow
-- **Store quality:** bug investigation, accessibility fixes, technical SEO and responsive layouts
+- **Shopify themes:** building and adjusting sections, product pages, collections and carts with Liquid, CSS and JavaScript
+- **Shopify apps:** checkout and customer account extensions, such as a delivery date at checkout and invoice PDFs on the order page, plus shipping rules with Shopify Functions
+- **Hydrogen:** features and fixes on product pages with React and TypeScript, using Weaverse
+- **Day-to-day fixes:** bugs, responsive layout and accessibility
 
 ## Tech stack
 
-![Skills](https://skillicons.dev/icons?i=js,ts,react,html,css,tailwind,vite,git,github,figma)
+![Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,git,github,figma)
 
-| Area | Tools |
-| --- | --- |
-| **Shopify** | Liquid, Shopify CLI, Hydrogen, metafields and metaobjects, Search & Discovery, Flow, Checkout Blocks |
-| **Front-end** | JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS |
-| **Integrations** | Weaverse, Google Tag Manager, Trustvox, Mercado Pago |
-| **Workflow** | Git, GitHub, Figma, ClickUp, Claude Code |
+- **Use most:** HTML, CSS, JavaScript, Liquid, Git and GitHub
+- **Also work with:** React, TypeScript, Hydrogen, Shopify CLI, metafields and metaobjects
+- **Tools:** Figma, ClickUp, Google Tag Manager, Claude Code
+
+## Currently learning
+
+- React and TypeScript in more depth
+- Shopify app development and GraphQL
+- Automated testing
+- UX/UI design
 
 ## Most used languages
 
