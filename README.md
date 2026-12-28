@@ -28,6 +28,12 @@ I'm also a Computer Science student.
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=natashayasu&layout=compact&theme=dracula)
 
+## GitHub activity
+
+<p align="center">
+  <img src="assets/snake.svg" alt="Snake moving through my GitHub contributions" width="100%">
+</p>
+
 ## Let's connect
 
 [LinkedIn](https://www.linkedin.com/in/natasha-yonamine/) · [Email](mailto:natashayonamine@gmail.com)
