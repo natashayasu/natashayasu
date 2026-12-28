@@ -2,14 +2,10 @@
 
 **Junior Front-end Developer | Shopify**
 
+<a href="https://www.linkedin.com/in/natasha-yonamine/"><img src="assets/linkedin.svg" alt="LinkedIn" width="112" height="32"></a>
+<a href="mailto:natashayonamine@gmail.com"><img src="assets/email.svg" alt="Email" width="112" height="32"></a>
+
 I'm a Computer Science student and a junior developer at Shakers, a Brazilian e-commerce agency. I work on Shopify stores day to day, mostly on themes, and I've also started building app extensions and working with Hydrogen.
-
-## Let's connect
-
-<p>
-  <a href="https://www.linkedin.com/in/natasha-yonamine/"><img src="https://img.shields.io/badge/LinkedIn-Natasha_Yonamine-0A66C2?style=for-the-badge" alt="LinkedIn: Natasha Yonamine" height="36"></a>
-  <a href="mailto:natashayonamine@gmail.com"><img src="https://img.shields.io/badge/Email-natashayonamine%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: natashayonamine@gmail.com" height="36"></a>
-</p>
 
 ## Experience so far
 
